@@ -207,7 +207,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </div>
       <div class="facts">
         <div><b><span lang="en">About 4 hours</span><span lang="es">Unas 4 horas</span></b><span lang="en">from sunset</span><span lang="es">desde el atardecer</span></div>
-        <div><b><span lang="en">Small groups</span><span lang="es">Grupos reducidos</span></b><span lang="en">up to 12 guests</span><span lang="es">hasta 12 personas</span></div>
+        <div><b><span lang="en">Small groups</span><span lang="es">Grupos reducidos</span></b><span lang="en">up to 8 guests</span><span lang="es">hasta 8 personas</span></div>
         <div><b>English · Español</b><span lang="en">guided in both</span><span lang="es">guiado en ambos</span></div>
       </div>
     </div>
@@ -318,7 +318,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       <dl>
         <dt><span lang="en">Where</span><span lang="es">Dónde</span></dt><dd><span lang="en">Location to be confirmed</span><span lang="es">Ubicación a confirmar</span></dd>
         <dt><span lang="en">When</span><span lang="es">Cuándo</span></dt><dd><span lang="en">Evenings, year‑round, weather permitting</span><span lang="es">Por la noche, todo el año, si el clima acompaña</span></dd>
-        <dt><span lang="en">Group</span><span lang="es">Grupo</span></dt><dd><span lang="en">Up to 12 guests, private groups available</span><span lang="es">Hasta 12 personas, grupos privados disponibles</span></dd>
+        <dt><span lang="en">Group</span><span lang="es">Grupo</span></dt><dd><span lang="en">Up to 8 guests, private groups available</span><span lang="es">Hasta 8 personas, grupos privados disponibles</span></dd>
         <dt><span lang="en">Price</span><span lang="es">Precio</span></dt><dd><span lang="en">Per person, on request</span><span lang="es">Por persona, a consultar</span></dd>
       </dl>
       <a class="btn" href="#book" style="background:#fff;color:#5a1430"><span lang="en">Request a date</span><span lang="es">Pedir una fecha</span></a>
@@ -406,7 +406,7 @@ const faq=[
 document.getElementById('faqs').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
 const pax=document.getElementById('f-pax');
-pax.innerHTML=Array.from({length:12},(_,i)=>`<option>${i+1}</option>`).join('')+'<option>12+</option>';
+pax.innerHTML=Array.from({length:8},(_,i)=>`<option>${i+1}</option>`).join('');
 pax.value='2';
 
 // language
