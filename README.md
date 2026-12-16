@@ -1,4 +1,4 @@
-# Noche Austral
+# Malbec & Stars
 
 Static landing page (English / Spanish) for a stargazing and Argentine wine experience.
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Noche Austral stargazing</title>
+<title>Malbec &amp; Stars</title>
 <meta name="claude:search" content="A bilingual English and Spanish landing page selling an evening experience in Argentina: stargazing through a telescope with a guide who is a historian of astronomy, followed by a dinner paired with Argentine wines. Visitors see the Meade LightBridge telescope used, read about the night, the timeline, what is included and send a booking request. Real amateur photos of Saturn and the Moon, and a dark night-sky illustration with mountains, vineyard rows, a telescope and wine glasses, in deep blue and Malbec red.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
@@ -122,7 +122,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 <body>
 
 <nav aria-label="Main">
-  <a class="logo" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1l2.6 8.4L24 12l-8.4 2.6L13 23l-2.6-8.4L2 12l8.4-2.6z" fill="#f2c6d4"/></svg>Noche Austral</a>
+  <a class="logo" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1l2.6 8.4L24 12l-8.4 2.6L13 23l-2.6-8.4L2 12l8.4-2.6z" fill="#f2c6d4"/></svg>Malbec &amp; Stars</a>
   <div class="links">
     <a href="#guide"><span lang="en">Your guide</span><span lang="es">Tu guía</span></a>
     <a href="#scope"><span lang="en">Telescope</span><span lang="es">Telescopio</span></a>
@@ -357,7 +357,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 
 <footer class="band">
   <div class="wrap">
-    <span>Noche Austral · <span lang="en">Stargazing and Argentine wine</span><span lang="es">Astronomía y vino argentino</span></span>
+    <span>Malbec &amp; Stars · <span lang="en">Stargazing and Argentine wine</span><span lang="es">Astronomía y vino argentino</span></span>
     <span><span lang="en">Please drink responsibly. Wine served to guests 18 and over.</span><span lang="es">Beber con moderación. Prohibida la venta a menores de 18 años.</span></span>
   </div>
 </footer>
@@ -423,8 +423,8 @@ document.getElementById('f').addEventListener('submit',e=>{
   e.preventDefault();
   const es=root.dataset.l==='es';
   const lines=es?
-   [`Pedido de reserva – Noche Austral`,`Nombre: ${v('f-name')}`,`Email: ${v('f-mail')}`,`Fecha: ${v('f-date')}`,`Personas: ${v('f-pax')}`,`Idioma: ${v('f-lang')}`,`Restricciones: ${v('f-diet')||'ninguna'}`,`Mensaje: ${v('f-msg')||'-'}`]:
-   [`Booking request – Noche Austral`,`Name: ${v('f-name')}`,`Email: ${v('f-mail')}`,`Date: ${v('f-date')}`,`Guests: ${v('f-pax')}`,`Language: ${v('f-lang')}`,`Dietary needs: ${v('f-diet')||'none'}`,`Message: ${v('f-msg')||'-'}`];
+   [`Pedido de reserva – Malbec & Stars`,`Nombre: ${v('f-name')}`,`Email: ${v('f-mail')}`,`Fecha: ${v('f-date')}`,`Personas: ${v('f-pax')}`,`Idioma: ${v('f-lang')}`,`Restricciones: ${v('f-diet')||'ninguna'}`,`Mensaje: ${v('f-msg')||'-'}`]:
+   [`Booking request – Malbec & Stars`,`Name: ${v('f-name')}`,`Email: ${v('f-mail')}`,`Date: ${v('f-date')}`,`Guests: ${v('f-pax')}`,`Language: ${v('f-lang')}`,`Dietary needs: ${v('f-diet')||'none'}`,`Message: ${v('f-msg')||'-'}`];
   document.getElementById('out-t').textContent=lines.join('\n');
   const o=document.getElementById('out');o.style.display='block';o.scrollIntoView({block:'nearest'});
 });
